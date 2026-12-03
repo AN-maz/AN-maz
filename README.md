@@ -122,7 +122,6 @@ Tugas besar mata kuliah pemrograman mobile.
 </div>
 
 ---
-
 <div align="center">
 
 ### `$ ./connect`
