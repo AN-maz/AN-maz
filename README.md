@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="img/banner.jpg" alt="Hi, I'm Purwa" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=800&center=true&vCenter=true&width=600&lines=Informatics+Student+%40+UTB;Full-Stack+Development;Software+Engineering+%26+System+Design;Exploring+Cybersecurity+%26+Open+Source" />
